@@ -10,6 +10,7 @@ use App\Http\Controllers\petugas\DashboardPetugasController;
 use App\Http\Controllers\petugas\BukuPetugasController;
 use App\Http\Controllers\petugas\PeminjamanPetugasController;
 use App\Http\Controllers\petugas\DataAnggotaController;
+use App\Http\Controllers\petugas\PengembalianPetugasController;
 use App\Http\Controllers\kepala_perpustakaan\DashboardKepalaController;
 use App\Http\Controllers\kepala_perpustakaan\BukuKepalaController;
 
@@ -57,6 +58,8 @@ Route::middleware(['auth', 'role:petugas'])->group(function () {
 
             Route::get('petugas/peminjaman', [PeminjamanPetugasController::class, 'index'])->name('petugas.peminjaman.index');
             Route::get('/petugas/peminjaman/konfirmasi/{id}', [PeminjamanPetugasController::class, 'konfirmasi'])->name('petugas.peminjaman.konfirmasi');
+            Route::get('petugas/pengembalian', [PengembalianPetugasController::class, 'index'])->name('petugas.pengembalian.index');
+            Route::post('/pengembalian/{id}/konfirmasi', [PengembalianPetugasController::class, 'store'])->name('petugas.pengembalian.store');
     });
 });
 

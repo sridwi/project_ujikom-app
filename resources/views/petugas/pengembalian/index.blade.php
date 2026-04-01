@@ -23,24 +23,32 @@
                     </tr>
                 </thead>
                 <tbody>
+                    @forelse($peminjamen as $p)
+                    @php
+                    $kembali = \Carbon\Carbon::now();
+                    $batas = \Carbon\Carbon::parse($p->tanggal_kembali);
+
+                    $telat = $kembali->gt($batas) ? $kembali->diffInDays($batas) : 0;
+                    $denda = $telat * 2000;
+                    @endphp
                     <tr>
-                        <td>PB01</td>
-                        <td>Dewi Ayu</td>
-                        <td>Laskar Pelangi</td>
-                        <td>13 Februari 2026</td>
-                        <td>0 hari</td>
-                        <td>-</td>
-                        <td><button class="btn-confirm">Konfirmasi</button></td>
+                        <td>PB{{ str_pad($p->id, 3, '0', STR_PAD_LEFT) }}</td>
+                        <td>{{ $p->user->name }}</td>
+                        <td>{{ $p->buku->judul_buku }}</td>
+                        <td>{{ \Carbon\Carbon::parse($p->tanggal_kembali)->translatedFormat('d F Y') }}</td>
+                        <td>{{ $telat }} hari</td>
+                        <td>{{ $denda > 0 ? 'Rp ' . number_format($denda, 0, ',', '.') : '-' }}</td>
+                        <td>
+                            <a href="" class="btn-confirm">
+                            Konfirmasi
+                            </a>
+                        </td>
                     </tr>
+                    @empty
                     <tr>
-                        <td>PB02</td>
-                        <td>Rizki</td>
-                        <td>Teluk Alaska</td>
-                        <td>15 Februari 2026</td>
-                        <td>2 hari</td>
-                        <td>Rp. 4.000</td>
-                        <td><button class="btn-confirm">Konfirmasi</button></td>
+                        <td colspan="7" style="text-align:center;">Tidak ada data</td>
                     </tr>
+                    @endforelse
                 </tbody>
             </table>
         </div>

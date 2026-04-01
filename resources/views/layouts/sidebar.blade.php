@@ -68,7 +68,7 @@
             </a>
         </li>
         <li>
-            <a href="#">
+            <a href="{{ route('petugas.pengembalian.index') }}" class="{{ request()->routeIs('petugas.pengembalian.*') ? 'active' : '' }}">
                 <i class="fas fa-undo"></i> Pengembalian
             </a>
         </li>
