@@ -1,0 +1,2208 @@
+/* CSS Login */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    min-height: 100vh;
+}
+
+/* KHUSUS LOGIN */
+.login-page {
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-page .main-container {
+    display: flex;
+    width: 90%;
+    max-width: 1000px;
+    gap: 50px;
+}
+
+.login-page .form-card {
+    padding: 40px;
+}
+
+.main-container {
+    display: flex;
+    width: 90%;
+    max-width: 1000px;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-section {
+    flex: 1;
+}
+
+.illustration img {
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 {
+    font-size: 2.2rem;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.6;
+}
+
+.form-section {
+    flex: 0.8;
+}
+
+.form-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.form-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.form-header img {
+    width: 35px;
+    align-items: center;
+}
+
+.form-header h2 {
+    font-size: 1.5rem;
+    color: #1a1a1a;
+    text-align: center;
+}
+
+.btn-status {
+    width: 100%;
+    background-color: #347a6d;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #333;
+    font-weight: 500;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #e8e8e8;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.helper-text {
+    font-size: 0.75rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.helper-text a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-submit {
+    width: 45%;
+    background-color: #347a6d;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Responsif untuk Tablet/HP */
+@media (max-width: 850px) {
+    .main-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    .btn-submit {
+        width: 100%;
+    }
+}
+
+
+/* CSS Registrasi */
+
+.register-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f4f7f6;
+}
+
+.register-page .main-container {
+    display: flex;
+    width: 90%;
+    max-width: 1000px;
+    gap: 50px;
+}
+
+.register-page .form-card {
+    padding: 30px;
+}
+
+
+.illustration img {
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 {
+    font-size: 2.2rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.form-section {
+    flex: 0.8;
+}
+
+.form-header {
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.form-header img {
+    width: 40px;
+}
+
+.form-header h2 {
+    color: #333;
+    font-size: 1.4rem;
+}
+
+.btn-top-daftar {
+    width: 100%;
+    background-color: #347a6d;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+}
+
+/* CSS Sidebar */
+/* --- SIDEBAR --- */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #387664; /* Hijau tua sesuai gambar sebelumnya */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: fixed; /* Tetap di kiri saat scroll */
+    left: 0;
+    top: 0;
+}
+
+.logo {
+    padding: 30px 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo i {
+    font-size: 1.8rem;
+    color: #85d8b4;
+}
+
+/* Nav Menu */
+.menu {
+    display: flex;
+    flex-direction: column; /* MEMAKSA MENU TURUN KE BAWAH */
+    flex: 1; /* Mengambil ruang sisa */
+}
+
+
+.menu ul {
+    list-style: none !important;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    list-style: none !important;
+}
+
+.menu a {
+    padding: 15px 25px;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none; /* Menghilangkan garis bawah biru */
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+    border-radius: 2px;
+}
+
+/* Hover & Active */
+.menu a:hover {
+    background-color: #6fcbb0;
+    color: white;
+} 
+
+.menu a.active {
+    background-color: #6fcbb0; /* hijau lebih terang */
+    color: black;
+    border-radius: 8px;
+}
+
+/* Bagian Logout */
+.menu form {
+    margin-top: auto; /* MEMAKSA LOGOUT KE PALING BAWAH */
+}
+
+.menu a, 
+.btn-logout {
+    text-decoration: none !important; /* Ini untuk hapus garis biru di bawah teks */
+    border: none !important;         /* Ini untuk hapus jika ada border tipis */
+    outline: none !important;
+}
+
+.btn-logout {
+    width: 100%;
+    padding: 15px 25px;
+    background: none;
+    border: none;
+    color: white; /* Warna merah muda agar jelas itu logout */
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: inherit; /* Biar font sama dengan menu lain */
+}
+
+.btn-logout:hover {
+    background-color: #6fcbb0;
+}
+
+.main-content {
+    margin-left: 250px; /* sama dengan lebar sidebar */
+    padding: 30px;
+    min-height: 100vh;
+    background: #f4f7f6;
+}
+
+
+/* CSS Dashboard Anggota  */
+.dashboard-anggota h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: 500;
+    font-family: serif;
+}
+
+.dashboard-anggota .stats-container { 
+    display: flex; 
+    gap: 15px; 
+    margin-bottom: 30px; 
+    flex-wrap: wrap; 
+}
+
+.dashboard-anggota .card-stat {
+    background: #6fcfae;
+    padding: 15px;
+    border-radius: 8px;
+    min-width: 180px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard-anggota .book-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); 
+    gap: 10px; 
+    margin-top: 20px; 
+}
+
+.dashboard-anggota .book-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: center;
+    width: 140px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+}
+.dashboard-anggota .book-card img { 
+    width: 100%; 
+    height: 160px;
+    object-fit: cover;
+    border-radius: 5px; 
+    margin-bottom: 10px; 
+}
+
+.dashboard-anggota .badge {
+    position: absolute; top: 10px; left: 10px;
+    background: #3f51b5; color: white; padding: 2px 8px; border-radius: 4px; font-size: 10px;
+}
+.dashboard-anggota .btn-pinjam {
+    background: #1b8a43; color: white; border: none;
+    padding: 8px 15px; border-radius: 5px; cursor: pointer; width: 100%; margin-top: 10px;
+}
+
+.dashboard-anggota .user-profile {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.dashboard-anggota .stats-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dashboard-anggota .stat-card {
+    background-color: #6fcbb0;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 180px;
+    width: fit-content;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.dashboard-anggota .stat-info span {
+    display: block;
+    font-size: 0.9rem;
+}
+
+.dashboard-anggota .stat-info strong {
+    font-size: 1.2rem;
+}
+
+.dashboard-anggota header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+
+/* CSS dataBuku petugas */
+
+.databuku-petugas h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #333;
+    font-family: serif; /* Meniru font judul di gambar */
+}
+
+/* Baris Pencarian & Tombol */
+.databuku-petugas .top-bar {
+    display: flex;
+    justify-content: flex-end; /* Geser ke kanan sesuai gambar */
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.databuku-petugas .search-box {
+    background-color: #f1f1f1;
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    width: 250px;
+}
+
+.databuku-petugas .search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+/* Desain Tabel Putih Bersih */
+.databuku-petugas .table-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.databuku-petugas .book-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.databuku-petugas .book-table th {
+    background-color: #fff;
+    padding: 15px;
+    text-align: left;
+    border-bottom: 2px solid #f0f0f0;
+    color: #666;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.databuku-petugas .book-table td {
+    padding: 15px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f7fafc;
+    color: #4a5568;
+    font-size: 14px;
+}
+
+.databuku-petugas .cover-img {
+    width: 45px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.databuku-petugas .book-table img {
+    display: block;
+}
+
+.databuku-petugas .aksi {
+    display: flex;
+    gap: 12px;
+    font-size: 18px;
+    color: #444;
+}
+
+.databuku-petugas .aksi i:hover { color: #3d7a6a; cursor: pointer; }
+
+
+/* CSS Dashboard Petugas */
+
+.dashboard-petugas header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-petugas header h1 {
+    font-size: 32px;
+    color: #333;
+    font-family: serif;
+}
+
+.dashboard-petugas .profile-icon {
+    font-size: 1.8rem;
+    color: #333;
+}
+
+/* --- STATS CARDS --- */
+.dashboard-petugas .stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 200px);
+    gap: 15px;
+    margin-bottom: 25px;
+    justify-content: flex-start;
+}
+
+.dashboard-petugas .stat-card {
+    background-color: #69cba1; /* Hijau terang kartu */
+    width: 100%;
+    height: 85px;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.dashboard-petugas .stat-card i {
+    font-size: 2.2rem;
+    color: #1a1a1a;
+}
+
+.dashboard-petugas .stat-info p {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.dashboard-petugas .stat-info span {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* --- TABLE SECTION --- */
+.dashboard-petugas .table-section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.dashboard-petugas .table-container {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    max-width: 85%;
+    overflow-x: auto;
+}
+
+/* TABLE */
+.dashboard-petugas .table-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* HEADER */
+.dashboard-petugas .table-container th {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 2px solid #eee;
+    font-size: 14px;
+}
+
+/* ISI TABLE */
+.dashboard-petugas .table-container td {
+    padding: 8px 12px;
+    vertical-align: middle;
+    font-size: 14px;
+    /* border-bottom: 1px solid #f0f0f0; */
+}
+
+/* BIAR GAMBAR GA NGEBESARIN ROW */
+.dashboard-petugas .table-container img {
+    width: 45px;
+    height: 60px;
+    object-fit: cover;
+}
+
+
+.dashboard-petugas .info-btn {
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #333;
+}
+
+.dashboard-petugas .badge {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.dashboard-petugas .badge-warning {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.dashboard-petugas .badge-success {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.dashboard-petugas .badge-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+
+
+
+/* CSS Tambah Buku  */
+
+/* Form Card Styling */
+.form-card {
+    background-color: white;
+    padding: 20px 30px; /* Diperkecil agar lebih compact */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    max-width: 800px;
+}
+
+.form-group {
+    margin-bottom: 15px; /* Jarak antar input diperkecil */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #444;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px; /* Padding input diperkecil sedikit */
+    background-color: #eeeeee;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+}
+
+/* Khusus untuk input file agar tidak abu-abu penuh */
+.form-group input[type="file"] {
+    background-color: transparent;
+    padding: 5px 0;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.btn-tambah {
+    background-color: #3d7a6a;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-tambah:hover {
+    background-color: #34695b;
+}
+
+/* css dashboard kepala */
+.dashboard-kepala .content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-kepala .content-header h1 {
+    font-size: 32px;
+    color: #333;
+    font-weight: 500;
+    font-family: serif;
+}
+
+.dashboard-kepala .user-profile i {
+    font-size: 28px;
+    color: #555;
+    cursor: pointer;
+}
+
+/* Stats Container (Flexbox) */
+.dashboard-kepala .stats-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.dashboard-kepala .stat-card {
+    background-color: #66ccaa; /* Warna hijau muda sesuai gambar */
+    flex: 1;
+    min-width: 180px;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    color: #1a1a1a;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.dashboard-kepala .icon-large {
+    font-size: 35px;
+    margin-right: 20px;
+}
+
+.dashboard-kepala .stat-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-kepala .stat-label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.dashboard-kepala .stat-number {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Bagian Tabel */
+.dashboard-kepala .peminjaman-section h3 {
+    margin-bottom: 20px;
+    color: #444;
+    font-weight: 500;
+}
+
+.dashboard-kepala .table-card {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.dashboard-kepala table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.dashboard-kepala th {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+    font-weight: 600;
+}
+
+.dashboard-kepala table td {
+    padding: 20px 15px;
+    color: #333;
+    vertical-align: middle;
+}
+
+/* Aksi Fix */
+.dashboard-kepala .action-cell {
+    justify-content: center;
+    align-items: center;
+    vertical-align: middle;
+}
+
+.dashboard-kepala .btn-action {
+    background: none;
+    border: none;
+    padding: 8px;
+    border-radius: 50%;
+    height: auto;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.dashboard-kepala .btn-action i {
+    font-size: 22px; /* Ukuran ini akan membuatnya terlihat jelas seperti di mockup */
+    color: #333;
+    line-height: 1;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.dashboard-kepala .btn-action:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+/* CSS databuku anggota */
+.buku-anggota .data-buku-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.buku-anggota .data-buku-header h1 {
+    font-family: serif; /* Menyesuaikan gaya font di gambar */
+    font-size: 32px;
+    color: #333;
+}
+
+.buku-anggota .search-container {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.buku-anggota .search-container input {
+    padding: 8px 15px;
+    border: none;
+    outline: none;
+    width: 250px;
+    font-size: 14px;
+}
+
+.buku-anggota .btn-search {
+    background: none;
+    border: none;
+    padding: 8px 10px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* --- GRID LAYOUT --- */
+.buku-anggota .book-list-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(300px, 300px)); /* 2 kolom sesuai gambar */
+    gap: 20px;
+    width: fit-content;
+}
+
+/* --- CARD STYLING --- */
+.buku-anggota .list-card {
+    background-color: #d9d9d9; /* Warna abu-abu background kartu */
+    border: 1px solid #999;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 450px;
+    justify-content: space-between;
+}
+
+.buku-anggota .card-info-wrapper {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.buku-anggota .card-info-wrapper img {
+    width: 100px; /* Ukuran sampul */
+    height: 140px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.buku-anggota .book-details h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+.buku-anggota .book-details .author {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.buku-anggota .book-details .stock {
+    font-size: 14px;
+    color: #333;
+}
+
+.buku-anggota .book-details .stock::before {
+    content: "Stok : "; /* Menambahkan teks label otomatis */
+}
+
+/* --- TOMBOL AKSI --- */
+.buku-anggota .card-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.buku-anggota .btn-detail, 
+.buku-anggota .btn-pinjam-alt {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.buku-anggota .btn-detail {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.buku-anggota .btn-pinjam-alt {
+    background-color: #1b8a43; /* Hijau tua sesuai gambar */
+    color: white;
+}
+
+.buku-anggota .btn-detail:hover {
+    background-color: #e0e0e0;
+}
+
+.buku-anggota .btn-pinjam-alt:hover {
+    background-color: #146c34;
+}
+
+/* CSS EDit Buku */
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.content-header h1 {
+    font-size: 28px;
+    color: #333;
+}
+
+.user-profile i {
+    font-size: 30px;
+    color: #333;
+}
+
+/* FORM CONTAINER (Image_e11f88.png) */
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    background-color: #eeeeee;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-submit {
+    background-color: #3d7a6a;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-submit:hover {
+    background-color: #316356;
+}
+
+/* CSS databuku kepala */
+.databuku-kepala h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #333;
+    font-family: serif; /* Meniru font judul di gambar */
+}
+
+/* Baris Pencarian & Tombol */
+.databuku-kepala .top-bar {
+    display: flex;
+    justify-content: flex-end; /* Geser ke kanan sesuai gambar */
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.databuku-kepala .search-box {
+    background-color: #f1f1f1;
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    width: 250px;
+}
+
+.databuku-kepala .search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+/* Desain Tabel Putih Bersih */
+.databuku-kepala .table-card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.databuku-kepala .book-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+}
+
+.databuku-kepala .book-table th {
+    background-color: #fff;
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 2px solid #f0f0f0;
+    color: #666;
+    font-size: 14px;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+.databuku-kepala .book-table td {
+    padding: 15px;
+    vertical-align: middle; /* Pastikan semua teks sejajar di tengah secara vertikal */
+    border-bottom: 1px solid #f8f9fa;
+    color: #444;
+    text-align: center;
+}
+
+
+.databuku-kepala .cover-img {
+    width: 45px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.databuku-kepala .aksi {
+    display: flex;
+    justify-content: center; /* Meratakan secara horizontal */
+    align-items: center;     /* Meratakan secara vertikal */
+    gap: 12px;
+    width: 100%;
+    height: 100%;            /* Memastikan mengambil tinggi penuh baris */
+}
+
+/* Tambahkan ini untuk mengatur tag link di dalam aksi */
+.databuku-kepala .aksi a {
+    display: flex;           /* Membuat link juga menjadi flex */
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;   /* Menghapus garis bawah link */
+    color: #444;            /* Warna ikon */
+    line-height: 1;          /* Menghilangkan extra space di atas/bawah */
+}
+
+.databuku-kepala .aksi i {
+    font-size: 18px;
+    display: inline-block;
+}
+
+.databuku-kepala .aksi i:hover { 
+    color: #3d7a6a; 
+    cursor: pointer; 
+    transform: scale(1.1);   /* Sedikit efek zoom agar lebih interaktif */
+}
+
+/* css show buku petugas */
+header h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Detail Card */
+.detail-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 800px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.back-btn {
+    font-size: 24px;
+    color: #333;
+    text-decoration: none;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Buttons */
+.btn {
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+}
+
+.btn-edit { background-color: #1a8344; }
+.btn-edit:hover { background-color: #146635; }
+
+.btn-delete { background-color: #c53030; }
+.btn-delete:hover { background-color: #9b2c2c; }
+
+/* Card Body Layout */
+.card-body {
+    display: flex;
+    gap: 40px;
+}
+
+.book-cover img {
+    width: 200px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.book-info p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #4a5568;
+    display: flex;
+    align-items: flex-start;
+}
+
+.book-info strong {
+    color: #2d3748;
+    min-width: 120px;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+/* Css showbuku anggota */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 35px;
+    max-width: 700px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    height: 350px;
+}
+
+.card-header {
+    margin-bottom: 25px;
+}
+
+.back-btn {
+    font-size: 24px;
+    color: #000;
+    text-decoration: none;
+}
+
+.card-body {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.book-image img {
+    width: 150px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Solusi Sejajar Sempurna */
+.book-details {
+    flex: 1;
+} 
+
+.info-row {
+    display: flex;
+    margin-bottom: 18px;
+    font-size: 18px;
+    color: #444;
+}
+
+.label {
+    width: 140px; /* Lebar tetap untuk label agar sejajar */
+    font-weight: 500;
+}
+
+.colon {
+    width: 20px;
+    text-align: center;
+}
+
+.value {
+    flex: 1;
+    font-weight: 400;
+}
+
+.card-actions a {
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+/* css showbuku kepala */
+/* Detail Card */
+.detail-card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 800px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.card-nav {
+    margin-bottom: 20px;
+}
+
+.btn-back {
+    font-size: 24px;
+    color: #333;
+    text-decoration: none;
+}
+
+.card-body {
+    display: flex;
+    gap: 50px;
+}
+
+.book-cover img {
+    width: 220px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Information Layout (Sejajar Sempurna) */
+.book-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 10px;
+}
+
+.info-group {
+    display: flex;
+    font-size: 18px;
+    color: #444;
+}
+
+.label {
+    width: 130px; /* Menentukan lebar label agar titik dua sejajar */
+    font-weight: 500;
+}
+
+.separator {
+    width: 20px;
+}
+
+.value {
+    flex: 1;
+}
+
+/* css peminjaman anggota */
+.peminjaman-anggota header h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #333;
+    font-family: serif;
+}
+
+/* Tabel */
+.peminjaman-anggota .table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.peminjaman-anggota table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.peminjaman-anggota thead th {
+    text-align: left;
+    padding: 15px;
+    border-bottom: 2px solid #f0f0f0;
+    color: #666;
+    font-weight: 600;
+}
+
+.peminjaman-anggota tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #f9f9f9;
+    color: #444;
+}
+
+/* Badge & Tombol */
+/* .peminjaman-anggota .status-badge {
+    background-color: #befdd7;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+} */
+
+.peminjaman-anggota .btn-action {
+    background-color: #1a8344;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.peminjaman-anggota .btn-action:hover {
+    background-color: #146635;
+}
+
+/* css konfirmasi peminjaman */
+.konfirmasi-p h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #333;
+    font-family: serif;
+}
+
+/* Layout Utama */
+.konfirmasi-p .card-konfirmasi {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.konfirmasi-p .confirmation-grid {
+    display: grid;
+    /* Kolom 1 lebar tetap, Kolom 2 & 3 bagi sisa ruang sama rata */
+    grid-template-columns: min-content 1fr 1fr; 
+    gap: 20px;
+    margin-bottom: 25px;
+    align-items: stretch;
+}
+
+/* Styling Box */
+.konfirmasi-p .box {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    background: #fff;
+    height: fit-content;
+}
+
+/* Box 1: Center Content */
+.konfirmasi-p .book-cover-box {
+    text-align: center;
+    width: 220px;
+    padding: 20px;
+}
+.konfirmasi-p .cover-img {
+    width: 140px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+.konfirmasi-p .book-info-text p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Box 2: Detail Row (Tengah) */
+.konfirmasi-p .detail-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* Box 3: Form */
+.konfirmasi-p .form-input-box h4 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.konfirmasi-p .form-group {
+    margin-bottom: 15px;
+}
+.konfirmasi-p .form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.konfirmasi-p .form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* TOMBOL AKSI (DI TENGAH) */
+.konfirmasi-p .action-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+    width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.konfirmasi-p .btn {
+    padding: 10px 25px;
+    font-size: 15px;
+    border-radius: 6px;
+    width: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.konfirmasi-p .btn-back {
+    background-color: #d1d5db;
+    color: #374151;
+    margin: 0 !important;
+}
+
+.konfirmasi-p .btn-submit {
+    background-color: #1a8344;
+    color: white;
+    margin: 0 !important;
+}
+
+/* css data anggota */
+/* Container Utama */
+.data-anggota-petugas .data-anggota-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* Header (Judul & Tombol) */
+.data-anggota-petugas .header-data {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.data-anggota-petugas .header-data h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.data-anggota-petugas .header-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Search Box */
+.data-anggota-petugas .search-box {
+    position: relative;
+    border-bottom: 2px solid #ddd;
+    padding: 5px;
+}
+
+.data-anggota-petugas .search-box input {
+    border: none;
+    outline: none;
+    padding-left: 25px;
+    font-size: 14px;
+}
+
+.data-anggota-petugas .search-box i {
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+/* Tombol Tambah */
+.data-anggota-petugas .btn-tambah {
+    background-color: #1a8344;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Table Styling */
+.data-anggota-petugas .table-wrapper {
+    overflow-x: auto;
+}
+
+.data-anggota-petugas .styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.data-anggota-petugas .styled-table thead tr {
+    border-bottom: 2px solid #eee;
+}
+
+.data-anggota-petugas .styled-table th {
+    text-align: left;
+    padding: 12px 15px;
+    color: #444;
+}
+
+.data-anggota-petugas .styled-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+/* Action Icons */
+.data-anggota-petugas .action-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.data-anggota-petugas .action-icons i {
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.data-anggota-petugas .view-icon { 
+    color: #333; 
+}
+
+.data-anggota-petugas .delete-icon { color: #000; }
+
+/* css tambah anggota */
+/* Container Utama */
+.tambah-anggota .tambah-anggota-container {
+    max-width: 900px; /* Batasi lebar agar tidak melar */
+    margin: 0 auto;
+}
+
+/* Page Header */
+.tambah-anggota .page-header h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Card Tambah (Wadah Putih) */
+.tambah-anggota .tambah-anggota-container .card-tambah {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Form Group Styling (Label di atas input) */
+.tambah-anggota .form-group {
+    margin-bottom: 20px;
+}
+
+.tambah-anggota .form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+/* Styling Input & Select (Latar Abu-abu) */
+.tambah-anggota .form-group input[type="text"],
+.tambah-anggota .form-group select,
+.tambah-anggota .form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: none; /* Tanpa border */
+    border-radius: 6px;
+    background-color: #f1f1f1; /* Warna abu-abu muda sesuai desain */
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Textarea agar tinggi */
+.tambah-anggota .form-group textarea {
+    height: 100px;
+    resize: none; /* Jangan biarkan di-drag */
+}
+
+/* Styling untuk select dropdown agar rapi */
+.tambah-anggota .form-group select {
+    appearance: none; /* Hapus panah bawaan browser */
+    background-image: url('data:image/svg+xml;charset=UTF-8,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23888" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"%3E%3Cpolyline points="6 9 12 15 18 9"%3E%3C/polyline%3E%3C/svg%3E');
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 15px;
+}
+
+/* Baris Bawah: No.Telp + Tombol nempel kanan */
+.tambah-anggota .action-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Tombol sejajar bawah input */
+    gap: 20px;
+}
+
+.tambah-anggota .telp-input-wrapper {
+    flex: 1; /* Input telp ambil ruang sisa */
+}
+
+/* Tombol Tambah (Hijau) */
+.tambah-anggota .btn-tambah {
+    background-color: #1a8344;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tambah-anggota .btn-tambah:hover {
+    background-color: #146635;
+}
+
+/* css peminjaman petugas */
+/* Container Utama */
+.peminj-petugas .peminjaman-petugas {
+    padding: 10px;
+}
+
+.peminj-petugas .header-title h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Card Putih */
+.peminj-petugas .card-peminjaman {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+/* Bagian Pencarian */
+.peminj-petugas .search-section {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.peminj-petugas .search-input-group {
+    flex: 1;
+}
+
+.peminj-petugas .search-input-group input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #fcfcfc;
+}
+
+.peminj-petugas .btn-cari {
+    background-color: #1a8344;
+    color: white;
+    border: none;
+    padding: 0 40px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Styling Tabel */
+.peminj-petugas .table-custom {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.peminj-petugas .table-custom th {
+    background-color: #f8f9fa;
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+    color: #444;
+    border-bottom: 2px solid #eee;
+}
+
+.peminj-petugas .table-custom td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Tombol Konfirmasi */
+.peminj-petugas .btn-konfirmasi {
+    background-color: #1a8344;
+    color: white;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.peminj-petugas .btn-konfirmasi:hover {
+    background-color: #146635;
+    transform: translateY(-1px);
+}
+
+/* css pengembalian anggota */
+.pengembalian-anggota .pengembalian-container {
+    padding: 10px;
+}
+
+.pengembalian-anggota .header-title h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.pengembalian-anggota .card-table {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.pengembalian-anggota .table-pengembalian {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pengembalian-anggota .table-pengembalian th {
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+    color: #444;
+    border-bottom: 2px solid #eee;
+}
+
+.pengembalian-anggota .table-pengembalian td {
+    padding: 20px 15px;
+    text-align: center;
+    border-bottom: 1px solid #f5f5f5;
+    font-size: 14px;
+    color: #333;
+}
+
+.pengembalian-anggota .status {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: white;
+    display: inline-block;
+    min-width: 90px;
+}
+
+.pengembalian-anggota .status-menunggu {
+    background-color: #1a8344;
+}
+
+.pengembalian-anggota .status-terlambat {
+    background-color: #c53030; /* Merah sesuai desain Figma */
+}
+
+/* css konfirmasi pengembalian anggota */
+.konfir-pengembalian .konfirmasi-pengembalian-container {
+    padding: 20px;
+    background-color: #f4f7f9;
+}
+
+.konfir-pengembalian .main-card-white {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.konfir-pengembalian .flex-row-container {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Setiap kolom diberi border tipis */
+.konfir-pengembalian .section-column {
+    flex: 1;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* Kolom 1: Gambar */
+.konfir-pengembalian .book-preview .image-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.konfir-pengembalian .book-preview h3 {
+    text-align: center;
+    margin-top: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Kolom 2: Teks Denda */
+.konfir-pengembalian .status-info {
+    display: flex;
+    align-items: center;
+}
+
+.konfir-pengembalian .info-box-gray p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.konfir-pengembalian .late-text {
+    font-weight: bold;
+}
+
+/* Kolom 3: Form */
+.konfir-pengembalian .form-instruction {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.konfir-pengembalian .input-group {
+    margin-bottom: 12px;
+}
+
+.konfir-pengembalian .input-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.konfir-pengembalian .input-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Tombol */
+.konfir-pengembalian .button-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.konfir-pengembalian .btn-gray-back {
+    background: #e2e8f0;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.konfir-pengembalian .btn-green-submit {
+    background: #1b8a43;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* css data petugas */
+.data-petugas .data-petugas-container {
+    padding: 15px;
+}
+
+/* Header & Search */
+.data-petugas .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.data-petugas .header-content h2 {
+    font-size: 26px;
+    font-weight: 500;
+    font-family: serif;
+    color: #333;
+}
+
+.data-petugas .actions-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.data-petugas .search-bar input {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f1f1f1; /* Abu-abu muda sesuai gambar */
+    width: 250px;
+}
+
+.data-petugas .btn-tambah-petugas {
+    background: transparent;
+    color: #ccc;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Card Tabel */
+.data-petugas .card-white-table {
+    background: white;
+    border-radius: 12px; /* Melengkung halus seperti di gambar */
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.data-petugas .table-petugas {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-petugas .table-petugas th {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1.5px solid #eee; /* Garis pemisah header */
+    color: #444;
+    font-weight: 600;
+}
+
+.data-petugas .table-petugas td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #f9f9f9; /* Garis halus antar baris */
+    font-size: 14px;
+    color: #333;
+}
+
+/* Tombol Aksi */
+.data-petugas .btn-action-view {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* css pengembalian petugas */
+.pengembalian-petugas {
+    padding: 20px;
+}
+
+.page-title {
+    font-family: serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.card-main {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+/* Styling Search Bar */
+.search-section {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.input-search {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.btn-search {
+    background: #1b8a43;
+    color: white;
+    border: none;
+    padding: 0 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Styling Tabel */
+.table-custom {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-custom th {
+    text-align: left;
+    padding: 15px;
+    color: #555;
+    font-weight: 600;
+    border-bottom: 2px solid #eee;
+}
+
+.table-custom td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f1f1;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Tombol Konfirmasi */
+.btn-confirm {
+    background: #1b8a43;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.btn-confirm:hover {
+    background: #146c34;
+}
